@@ -1,0 +1,7 @@
+{
+  "games": {
+    "com.fakestudio.fakegame1": "FakeGame1",
+    "com.randomgames.cyberdash": "CyberDash",
+    "com.example.skyracer": "SkyRacer"
+  }
+}
