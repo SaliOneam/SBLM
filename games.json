@@ -1,7 +1,6 @@
 {
   "games": {
-    "com.fakestudio.fakegame1": "FakeGame1",
-    "com.randomgames.cyberdash": "CyberDash",
-    "com.example.skyracer": "SkyRacer"
+    "com.netflix.NGP.Kamo": "RDR1",
+    "com.rockstargames.rdr": "RDR1",
   }
 }
