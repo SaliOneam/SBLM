@@ -2,6 +2,10 @@
   "games": {
     "com.netflix.NGP.Kamo": "RDR1",
     "com.rockstargames.rdr": "RDR1",
-    "com.playdead.limbo.full": "limbo"
+    "com.playdead.limbo.full": "limbo",
+    "com.FYQD.BrightMemory": "BrightMemory",
+    "com.playdigious.deadcells.mobile": "DeadCells",
+    "com.feralinteractive.gridlegends_android": "GridLegends",
+    "com.kurogame.wutheringwaves.global": "WutheringWaves"
   }
 }
